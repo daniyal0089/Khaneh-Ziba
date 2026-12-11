@@ -1,0 +1,277 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Tahoma, sans-serif;
+    background: #fffdf8;
+    color: #333b32;
+    line-height: 1.8;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Header */
+
+.site-header {
+    background: #fff;
+    border-bottom: 1px solid #eee9df;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-content {
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 800;
+    color: #315c45;
+}
+
+.logo span {
+    color: #d49b58;
+}
+
+.main-nav {
+    display: flex;
+    gap: 28px;
+}
+
+.main-nav a {
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.main-nav a:hover {
+    color: #d49b58;
+}
+
+.cart-link {
+    background: #315c45;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 10px;
+    font-size: 13px;
+}
+
+/* Hero */
+
+.hero {
+    background: linear-gradient(120deg, #f3eadb, #f8f4eb);
+    padding: 85px 0;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-text {
+    max-width: 580px;
+}
+
+.hero-label,
+.section-label {
+    color: #b47c3d;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    line-height: 1.7;
+    margin: 12px 0;
+    color: #315c45;
+}
+
+.hero-text p {
+    color: #77766d;
+    margin-bottom: 28px;
+    font-size: 16px;
+}
+
+.primary-btn {
+    display: inline-block;
+    background: #315c45;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.primary-btn:hover {
+    background: #244633;
+}
+
+.hero-decoration {
+    text-align: center;
+}
+
+.hero-circle {
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    background: #e4d4b8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 110px;
+    margin-bottom: 15px;
+}
+
+.hero-decoration span {
+    color: #77766d;
+    font-size: 14px;
+}
+
+/* Categories */
+
+.categories-section {
+    padding: 75px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading span {
+    color: #b47c3d;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.section-heading h2 {
+    color: #315c45;
+    font-size: 28px;
+    margin-top: 5px;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.category-card {
+    background: white;
+    border: 1px solid #eee9df;
+    border-radius: 16px;
+    padding: 30px 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px #0000000c;
+    border-color: #d4b58a;
+}
+
+.category-card span {
+    font-size: 45px;
+}
+
+.category-card h3 {
+    font-size: 15px;
+    margin-top: 12px;
+    color: #315c45;
+}
+
+/* Introduction */
+
+.intro-section {
+    background: #f3f5ef;
+    padding: 65px 0;
+}
+
+.intro-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.intro-content h2 {
+    color: #315c45;
+    font-size: 27px;
+    margin: 10px 0;
+}
+
+.intro-content p {
+    color: #77766d;
+    max-width: 650px;
+    margin-bottom: 15px;
+}
+
+.text-link {
+    color: #b47c3d;
+    font-weight: bold;
+}
+
+.intro-icon {
+    font-size: 100px;
+}
+
+/* Footer */
+
+.site-footer {
+    background: #244633;
+    color: white;
+    padding: 35px 0;
+}
+
+.footer-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.footer-content h2 {
+    font-size: 23px;
+    margin-bottom: 5px;
+}
+
+.footer-content p {
+    color: #e0e8df;
+    font-size: 13px;
+}
+
+/* Mobile */
+
+@media (max-width: 800px) {
+    .header-content {
+        flex-wrap: wrap;
+        padding: 15px 0;
+        justify-content: center;
+    }
+
+    .main-nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
