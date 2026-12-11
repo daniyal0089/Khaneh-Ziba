@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 100">
+  <rect width="320" height="100" rx="18" fill="#ffffff"/>
+  <circle cx="55" cy="50" r="37" fill="#f2e7d5"/>
+  <path d="M25 49 L55 22 L85 49 V79 H25 Z" fill="#315c46"/>
+  <path d="M20 50 L55 18 L90 50" fill="none" stroke="#d58b38" stroke-width="6" stroke-linecap="round"/>
+  <rect x="48" y="53" width="15" height="26" rx="3" fill="#ffffff"/>
+  <rect x="32" y="53" width="11" height="11" rx="2" fill="#f2b95f"/>
+  <rect x="68" y="53" width="11" height="11" rx="2" fill="#f2b95f"/>
+  <text x="290" y="58" font-family="Tahoma, sans-serif" font-size="29" font-weight="bold" text-anchor="end" fill="#315c46">خانه‌زیبا</text>
+</svg>
