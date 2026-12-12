@@ -1,0 +1,136 @@
+/* استایل اختصاصی صفحه محصولات */
+
+.products-page {
+    padding: 65px 0;
+    background: #fffdf8;
+    min-height: 65vh;
+}
+
+.products-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.products-heading span {
+    color: #b47c3d;
+    font-weight: bold;
+}
+
+.products-heading h1 {
+    color: #315c45;
+    font-size: 34px;
+    margin: 10px 0;
+}
+
+.products-heading p {
+    color: #77766d;
+    font-size: 15px;
+}
+
+/* چیدمان محصولات */
+
+.products-page .products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* کارت محصول */
+
+.products-page .product-card {
+    background: #ffffff;
+    border: 1px solid #eee9df;
+    border-radius: 16px;
+    padding: 22px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    min-width: 0;
+}
+
+.products-page .product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* تصویر نمایشی محصول */
+
+.products-page .product-image {
+    background: #f3eadb;
+    border-radius: 13px;
+    height: 170px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 75px;
+    margin-bottom: 18px;
+}
+
+/* اطلاعات محصول */
+
+.products-page .product-card h2 {
+    color: #315c45;
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.products-page .product-card p {
+    color: #77766d;
+    font-size: 13px;
+    margin-bottom: 12px;
+    min-height: 46px;
+}
+
+.products-page .product-card strong {
+    display: block;
+    color: #b47c3d;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+/* دکمه محصول */
+
+.products-page .product-card button {
+    background: #315c45;
+    color: #ffffff;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 14px;
+    width: 100%;
+    transition: background 0.3s ease;
+}
+
+.products-page .product-card button:hover {
+    background: #244633;
+}
+
+/* تبلت */
+
+@media (max-width: 800px) {
+    .products-page .products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* موبایل */
+
+@media (max-width: 500px) {
+    .products-page {
+        padding: 40px 0;
+    }
+
+    .products-heading h1 {
+        font-size: 25px;
+    }
+
+    .products-page .products-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .products-page .product-card {
+        padding: 18px;
+    }
+}
